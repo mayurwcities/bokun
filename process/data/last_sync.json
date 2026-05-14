@@ -1,0 +1,24 @@
+{
+    "last_full_sync": "2026-05-14T07:59:40+00:00",
+    "last_resync": "2026-05-14T08:01:08+00:00",
+    "rows_written": 0,
+    "last_full_sync_rows": 40,
+    "last_full_sync_activities": 51,
+    "last_full_sync_skipped": [
+        120533,
+        97553,
+        319673,
+        319676,
+        319682,
+        319684,
+        319685,
+        319692,
+        319701,
+        319704,
+        319714
+    ],
+    "last_resync_modified_count": 0,
+    "last_resync_refreshed": 0,
+    "last_resync_deactivated": [],
+    "last_resync_skipped": []
+}

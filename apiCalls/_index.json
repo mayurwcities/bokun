@@ -1,0 +1,386 @@
+[
+    {
+        "n": 1,
+        "file": "01-currency-findAll.md",
+        "method": "GET",
+        "path": "\/currency.json\/findAll",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 2,
+        "file": "02-country-findAll.md",
+        "method": "GET",
+        "path": "\/country.json\/findAll",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 3,
+        "file": "03-language-findAll.md",
+        "method": "GET",
+        "path": "\/language.json\/findAll",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 4,
+        "file": "04-tag-groups.md",
+        "method": "GET",
+        "path": "\/tag.json\/groups",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 5,
+        "file": "05-category-activities.md",
+        "method": "GET",
+        "path": "\/category.json\/ACTIVITIES",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 6,
+        "file": "06-category-accommodation.md",
+        "method": "GET",
+        "path": "\/category.json\/ACCOMMODATION",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 7,
+        "file": "07-category-transport.md",
+        "method": "GET",
+        "path": "\/category.json\/TRANSPORT",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 8,
+        "file": "08-category-car_rental.md",
+        "method": "GET",
+        "path": "\/category.json\/CAR_RENTAL",
+        "status": "ERR",
+        "note": "Bokun GET \/category.json\/CAR_RENTAL -> HTTP 500 :: {\"error\":{\"code\":500,\"message\":\"Internal Server Error\"}}"
+    },
+    {
+        "n": 9,
+        "file": "09-product-list-list.md",
+        "method": "GET",
+        "path": "\/product-list.json\/list",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 10,
+        "file": "10-product-list-by-slug.md",
+        "method": "GET",
+        "path": "\/product-list.json\/slug\/{slug}",
+        "status": "STUB",
+        "note": "No product lists with a slug configured on this account \u2014 endpoint not invoked."
+    },
+    {
+        "n": 11,
+        "file": "11-activity-active-ids.md",
+        "method": "GET",
+        "path": "\/activity.json\/active-ids",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 12,
+        "file": "12-activity-list-by-id.md",
+        "method": "GET",
+        "path": "\/activity.json\/list-by-id",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 13,
+        "file": "13-activity-list-updated.md",
+        "method": "GET",
+        "path": "\/activity.json\/list-updated",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 14,
+        "file": "14-activity-search.md",
+        "method": "POST",
+        "path": "\/activity.json\/search",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 15,
+        "file": "15-activity-by-id.md",
+        "method": "GET",
+        "path": "\/activity.json\/{id}",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 16,
+        "file": "16-activity-by-slug.md",
+        "method": "GET",
+        "path": "\/activity.json\/slug\/{slug}",
+        "status": "ERR",
+        "note": "Bokun GET \/activity.json\/slug\/great-ocean-road-12-apostles-private-luxury-tour-reverse-all-incl?lang=EN -> HTTP 404 :: {\"message\":\"Activity not found\",\"fields\":[]}"
+    },
+    {
+        "n": 17,
+        "file": "17-activity-availabilities.md",
+        "method": "GET",
+        "path": "\/activity.json\/{id}\/availabilities",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 18,
+        "file": "18-activity-upcoming-availabilities.md",
+        "method": "GET",
+        "path": "\/activity.json\/{id}\/upcoming-availabilities\/{max}",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 19,
+        "file": "19-activity-price-list.md",
+        "method": "GET",
+        "path": "\/activity.json\/{id}\/price-list",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 20,
+        "file": "20-activity-pickup-places.md",
+        "method": "GET",
+        "path": "\/activity.json\/{id}\/pickup-places",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 21,
+        "file": "21-accommodation-search.md",
+        "method": "POST",
+        "path": "\/accommodation.json\/search",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 22,
+        "file": "22-accommodation-by-id.md",
+        "method": "GET",
+        "path": "\/accommodation.json\/{id}",
+        "status": "STUB",
+        "note": "No accommodation products on this account \u2014 endpoint not invoked."
+    },
+    {
+        "n": 23,
+        "file": "23-accommodation-by-slug.md",
+        "method": "GET",
+        "path": "\/accommodation.json\/slug\/{slug}",
+        "status": "STUB",
+        "note": "No accommodation products on this account \u2014 endpoint not invoked."
+    },
+    {
+        "n": 24,
+        "file": "24-accommodation-rooms.md",
+        "method": "GET",
+        "path": "\/accommodation.json\/{id}\/rooms",
+        "status": "STUB",
+        "note": "No accommodation products on this account \u2014 endpoint not invoked."
+    },
+    {
+        "n": 25,
+        "file": "25-accommodation-check-availability.md",
+        "method": "GET",
+        "path": "\/accommodation.json\/{id}\/check-availability",
+        "status": "STUB",
+        "note": "No accommodation products on this account \u2014 endpoint not invoked."
+    },
+    {
+        "n": 26,
+        "file": "26-accommodation-availabilities.md",
+        "method": "POST",
+        "path": "\/accommodation.json\/availabilities",
+        "status": "STUB",
+        "note": "No accommodation products on this account \u2014 endpoint not invoked."
+    },
+    {
+        "n": 27,
+        "file": "27-accommodation-check-room-availability.md",
+        "method": "POST",
+        "path": "\/accommodation.json\/check-room-availability",
+        "status": "STUB",
+        "note": "No accommodation products on this account \u2014 endpoint not invoked."
+    },
+    {
+        "n": 28,
+        "file": "28-route-list.md",
+        "method": "GET",
+        "path": "\/route.json\/list",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 29,
+        "file": "29-route-by-id.md",
+        "method": "GET",
+        "path": "\/route.json\/{id}",
+        "status": "STUB",
+        "note": "No transport routes on this account \u2014 endpoint not invoked."
+    },
+    {
+        "n": 30,
+        "file": "30-route-check-availability.md",
+        "method": "POST",
+        "path": "\/route.json\/check-availability",
+        "status": "STUB",
+        "note": "No transport routes on this account \u2014 endpoint not invoked."
+    },
+    {
+        "n": 31,
+        "file": "31-shopping-cart-empty.md",
+        "method": "GET",
+        "path": "\/shopping-cart.json\/session\/{sessionId}",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 32,
+        "file": "32-shopping-cart-add-activity.md",
+        "method": "POST",
+        "path": "\/shopping-cart.json\/session\/{sessionId}\/activity",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 33,
+        "file": "33-cart-apply-promo-code.md",
+        "method": "GET",
+        "path": "\/cart.json\/{sessionId}\/apply-promo-code\/{promoCode}",
+        "status": "ERR",
+        "note": "Bokun GET \/cart.json\/wc-allapi-76cf80056f2c\/apply-promo-code\/SAMPLE_PROMO -> HTTP 400 :: {\"message\":\"Promo code: NOT_FOUND\",\"fields\":{\"reason\":\"NOT_FOUND\"}}"
+    },
+    {
+        "n": 34,
+        "file": "34-cart-remove-promo-code.md",
+        "method": "GET",
+        "path": "\/cart.json\/{sessionId}\/remove-promo-code",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 35,
+        "file": "35-cart-apply-gift-card.md",
+        "method": "GET",
+        "path": "\/cart.json\/{sessionId}\/apply-gift-card\/{giftCardCode}",
+        "status": "ERR",
+        "note": "Bokun GET \/cart.json\/wc-allapi-76cf80056f2c\/apply-gift-card\/SAMPLE_GIFT -> HTTP 400 :: {\"message\":\"NOT_FOUND\",\"fields\":{\"errorType\":\"NOT_FOUND\"}}"
+    },
+    {
+        "n": 36,
+        "file": "36-cart-track-affiliate.md",
+        "method": "GET",
+        "path": "\/cart.json\/{sessionId}\/track-affiliate\/{affiliateCode}",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 37,
+        "file": "37-cart-get.md",
+        "method": "GET",
+        "path": "\/cart.json\/{sessionId}",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 38,
+        "file": "38-cart-activity-add-legacy.md",
+        "method": "POST",
+        "path": "\/cart.json\/{sessionId}\/activity",
+        "status": "ERR",
+        "note": "Bokun POST \/cart.json\/wc-allapi-76cf80056f2c\/activity?lang=EN&currency=USD -> HTTP 400 :: {\"message\":\"Error occurred: logic.InvalidDataException - Invalid ActivityBookingRequest - No passengers specified (Field: passengers)\",\"fields\":[]}"
+    },
+    {
+        "n": 39,
+        "file": "39-question-shopping-cart.md",
+        "method": "GET",
+        "path": "\/question.json\/shopping-cart\/{sessionId}",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 40,
+        "file": "40-question-activity-booking.md",
+        "method": "GET",
+        "path": "\/question.json\/activity-booking\/{activityBookingId}",
+        "status": "ERR",
+        "note": "Bokun GET \/question.json\/activity-booking\/130781410?lang=EN -> HTTP 400 :: {\"message\":\"Error occurred: java.lang.NullPointerException - Cannot invoke \\\"models.booking.Booking.getSeller()\\\" because the return value of \\\"models.booking.ProductBooking.getBooking()\\\" is null\",\"fields\":[]}"
+    },
+    {
+        "n": 41,
+        "file": "41-checkout-options-shopping-cart.md",
+        "method": "GET",
+        "path": "\/checkout.json\/options\/shopping-cart\/{sessionId}",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 42,
+        "file": "42-checkout-options-booking-request.md",
+        "method": "POST",
+        "path": "\/checkout.json\/options\/booking-request",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 43,
+        "file": "43-booking-search.md",
+        "method": "POST",
+        "path": "\/booking.json\/booking-search",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 44,
+        "file": "44-product-booking-search.md",
+        "method": "POST",
+        "path": "\/booking.json\/product-booking-search",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 45,
+        "file": "45-booking-guest-reserved.md",
+        "method": "GET",
+        "path": "\/booking.json\/guest\/{sessionId}\/reserved",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 46,
+        "file": "46-booking-activity-booking-by-code.md",
+        "method": "GET",
+        "path": "\/booking.json\/activity-booking\/{id}",
+        "status": "ERR",
+        "note": "Bokun GET \/booking.json\/activity-booking\/HIG-T130781410 -> HTTP 400 :: {\"message\":\"Error occurred: java.lang.NullPointerException - Cannot invoke \\\"models.booking.Booking.getSeller()\\\" because the return value of \\\"models.booking.ProductBooking.getBooking()\\\" is null\",\"fields\":[]}"
+    },
+    {
+        "n": 47,
+        "file": "47-shopping-cart-remove-activity.md",
+        "method": "GET",
+        "path": "\/shopping-cart.json\/session\/{sessionId}\/remove-activity\/{activityBookingId}",
+        "status": "200",
+        "note": ""
+    },
+    {
+        "n": 48,
+        "file": "48-cart-remove.md",
+        "method": "GET",
+        "path": "\/cart.json\/{sessionId}\/remove\/{productBookingConfirmationCode}",
+        "status": "200",
+        "note": ""
+    }
+]

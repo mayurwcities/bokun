@@ -1,0 +1,201 @@
+[2026-05-14T06:33:03Z] [32690] [INFO] FULL sync starting (host=api.bokun.io, forward_days=365, window_days=30)
+[2026-05-14T06:33:05Z] [32690] [INFO] active activities: 51 across 10 suppliers
+[2026-05-14T06:39:47Z] [32690] [INFO] progress 10/51 activities; 7838 rows so far
+[2026-05-14T06:44:06Z] [32690] [INFO] progress 20/51 activities; 11072 rows so far
+[2026-05-14T06:51:42Z] [32690] [INFO] progress 30/51 activities; 17189 rows so far
+[2026-05-14T06:54:53Z] [32690] [WARN] activity 319673 window 2026-05-14..2026-06-13 failed: GET /activity.json/319673/availabilities?start=2026-05-14&end=2026-06-13&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:54:55Z] [32690] [WARN] activity 319673 window 2026-06-14..2026-07-14 failed: GET /activity.json/319673/availabilities?start=2026-06-14&end=2026-07-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:54:56Z] [32690] [WARN] activity 319673 window 2026-07-15..2026-08-14 failed: GET /activity.json/319673/availabilities?start=2026-07-15&end=2026-08-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:54:57Z] [32690] [WARN] activity 319673 window 2026-08-15..2026-09-14 failed: GET /activity.json/319673/availabilities?start=2026-08-15&end=2026-09-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:54:58Z] [32690] [WARN] activity 319673 window 2026-09-15..2026-10-15 failed: GET /activity.json/319673/availabilities?start=2026-09-15&end=2026-10-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:00Z] [32690] [WARN] activity 319673 window 2026-10-16..2026-11-15 failed: GET /activity.json/319673/availabilities?start=2026-10-16&end=2026-11-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:01Z] [32690] [WARN] activity 319673 window 2026-11-16..2026-12-16 failed: GET /activity.json/319673/availabilities?start=2026-11-16&end=2026-12-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:03Z] [32690] [WARN] activity 319673 window 2026-12-17..2027-01-16 failed: GET /activity.json/319673/availabilities?start=2026-12-17&end=2027-01-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:05Z] [32690] [WARN] activity 319673 window 2027-01-17..2027-02-16 failed: GET /activity.json/319673/availabilities?start=2027-01-17&end=2027-02-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:09Z] [32690] [WARN] activity 319673 window 2027-02-17..2027-03-19 failed: GET /activity.json/319673/availabilities?start=2027-02-17&end=2027-03-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:10Z] [32690] [WARN] activity 319673 window 2027-03-20..2027-04-19 failed: GET /activity.json/319673/availabilities?start=2027-03-20&end=2027-04-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:12Z] [32690] [WARN] activity 319673 window 2027-04-20..2027-05-14 failed: GET /activity.json/319673/availabilities?start=2027-04-20&end=2027-05-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:14Z] [32690] [WARN] activity 319676 window 2026-05-14..2026-06-13 failed: GET /activity.json/319676/availabilities?start=2026-05-14&end=2026-06-13&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:15Z] [32690] [WARN] activity 319676 window 2026-06-14..2026-07-14 failed: GET /activity.json/319676/availabilities?start=2026-06-14&end=2026-07-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:16Z] [32690] [WARN] activity 319676 window 2026-07-15..2026-08-14 failed: GET /activity.json/319676/availabilities?start=2026-07-15&end=2026-08-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:18Z] [32690] [WARN] activity 319676 window 2026-08-15..2026-09-14 failed: GET /activity.json/319676/availabilities?start=2026-08-15&end=2026-09-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:19Z] [32690] [WARN] activity 319676 window 2026-09-15..2026-10-15 failed: GET /activity.json/319676/availabilities?start=2026-09-15&end=2026-10-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:20Z] [32690] [WARN] activity 319676 window 2026-10-16..2026-11-15 failed: GET /activity.json/319676/availabilities?start=2026-10-16&end=2026-11-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:21Z] [32690] [WARN] activity 319676 window 2026-11-16..2026-12-16 failed: GET /activity.json/319676/availabilities?start=2026-11-16&end=2026-12-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:23Z] [32690] [WARN] activity 319676 window 2026-12-17..2027-01-16 failed: GET /activity.json/319676/availabilities?start=2026-12-17&end=2027-01-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:24Z] [32690] [WARN] activity 319676 window 2027-01-17..2027-02-16 failed: GET /activity.json/319676/availabilities?start=2027-01-17&end=2027-02-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:26Z] [32690] [WARN] activity 319676 window 2027-02-17..2027-03-19 failed: GET /activity.json/319676/availabilities?start=2027-02-17&end=2027-03-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:27Z] [32690] [WARN] activity 319676 window 2027-03-20..2027-04-19 failed: GET /activity.json/319676/availabilities?start=2027-03-20&end=2027-04-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:28Z] [32690] [WARN] activity 319676 window 2027-04-20..2027-05-14 failed: GET /activity.json/319676/availabilities?start=2027-04-20&end=2027-05-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:28Z] [32690] [INFO] progress 40/51 activities; 20117 rows so far
+[2026-05-14T06:55:30Z] [32690] [WARN] activity 319682 window 2026-05-14..2026-06-13 failed: GET /activity.json/319682/availabilities?start=2026-05-14&end=2026-06-13&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:32Z] [32690] [WARN] activity 319682 window 2026-06-14..2026-07-14 failed: GET /activity.json/319682/availabilities?start=2026-06-14&end=2026-07-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:32Z] [32690] [WARN] activity 319682 window 2026-07-15..2026-08-14 failed: GET /activity.json/319682/availabilities?start=2026-07-15&end=2026-08-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:33Z] [32690] [WARN] activity 319682 window 2026-08-15..2026-09-14 failed: GET /activity.json/319682/availabilities?start=2026-08-15&end=2026-09-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:35Z] [32690] [WARN] activity 319682 window 2026-09-15..2026-10-15 failed: GET /activity.json/319682/availabilities?start=2026-09-15&end=2026-10-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:38Z] [32690] [WARN] activity 319682 window 2026-10-16..2026-11-15 failed: GET /activity.json/319682/availabilities?start=2026-10-16&end=2026-11-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:39Z] [32690] [WARN] activity 319682 window 2026-11-16..2026-12-16 failed: GET /activity.json/319682/availabilities?start=2026-11-16&end=2026-12-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:40Z] [32690] [WARN] activity 319682 window 2026-12-17..2027-01-16 failed: GET /activity.json/319682/availabilities?start=2026-12-17&end=2027-01-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:41Z] [32690] [WARN] activity 319682 window 2027-01-17..2027-02-16 failed: GET /activity.json/319682/availabilities?start=2027-01-17&end=2027-02-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:42Z] [32690] [WARN] activity 319682 window 2027-02-17..2027-03-19 failed: GET /activity.json/319682/availabilities?start=2027-02-17&end=2027-03-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:43Z] [32690] [WARN] activity 319682 window 2027-03-20..2027-04-19 failed: GET /activity.json/319682/availabilities?start=2027-03-20&end=2027-04-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:45Z] [32690] [WARN] activity 319682 window 2027-04-20..2027-05-14 failed: GET /activity.json/319682/availabilities?start=2027-04-20&end=2027-05-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:46Z] [32690] [WARN] activity 319684 window 2026-05-14..2026-06-13 failed: GET /activity.json/319684/availabilities?start=2026-05-14&end=2026-06-13&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:48Z] [32690] [WARN] activity 319684 window 2026-06-14..2026-07-14 failed: GET /activity.json/319684/availabilities?start=2026-06-14&end=2026-07-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:49Z] [32690] [WARN] activity 319684 window 2026-07-15..2026-08-14 failed: GET /activity.json/319684/availabilities?start=2026-07-15&end=2026-08-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:50Z] [32690] [WARN] activity 319684 window 2026-08-15..2026-09-14 failed: GET /activity.json/319684/availabilities?start=2026-08-15&end=2026-09-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:52Z] [32690] [WARN] activity 319684 window 2026-09-15..2026-10-15 failed: GET /activity.json/319684/availabilities?start=2026-09-15&end=2026-10-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:53Z] [32690] [WARN] activity 319684 window 2026-10-16..2026-11-15 failed: GET /activity.json/319684/availabilities?start=2026-10-16&end=2026-11-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:55Z] [32690] [WARN] activity 319684 window 2026-11-16..2026-12-16 failed: GET /activity.json/319684/availabilities?start=2026-11-16&end=2026-12-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:57Z] [32690] [WARN] activity 319684 window 2026-12-17..2027-01-16 failed: GET /activity.json/319684/availabilities?start=2026-12-17&end=2027-01-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:58Z] [32690] [WARN] activity 319684 window 2027-01-17..2027-02-16 failed: GET /activity.json/319684/availabilities?start=2027-01-17&end=2027-02-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:55:59Z] [32690] [WARN] activity 319684 window 2027-02-17..2027-03-19 failed: GET /activity.json/319684/availabilities?start=2027-02-17&end=2027-03-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:00Z] [32690] [WARN] activity 319684 window 2027-03-20..2027-04-19 failed: GET /activity.json/319684/availabilities?start=2027-03-20&end=2027-04-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:01Z] [32690] [WARN] activity 319684 window 2027-04-20..2027-05-14 failed: GET /activity.json/319684/availabilities?start=2027-04-20&end=2027-05-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:02Z] [32690] [WARN] activity 319685 window 2026-05-14..2026-06-13 failed: GET /activity.json/319685/availabilities?start=2026-05-14&end=2026-06-13&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:03Z] [32690] [WARN] activity 319685 window 2026-06-14..2026-07-14 failed: GET /activity.json/319685/availabilities?start=2026-06-14&end=2026-07-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:05Z] [32690] [WARN] activity 319685 window 2026-07-15..2026-08-14 failed: GET /activity.json/319685/availabilities?start=2026-07-15&end=2026-08-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:07Z] [32690] [WARN] activity 319685 window 2026-08-15..2026-09-14 failed: GET /activity.json/319685/availabilities?start=2026-08-15&end=2026-09-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:08Z] [32690] [WARN] activity 319685 window 2026-09-15..2026-10-15 failed: GET /activity.json/319685/availabilities?start=2026-09-15&end=2026-10-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:10Z] [32690] [WARN] activity 319685 window 2026-10-16..2026-11-15 failed: GET /activity.json/319685/availabilities?start=2026-10-16&end=2026-11-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:11Z] [32690] [WARN] activity 319685 window 2026-11-16..2026-12-16 failed: GET /activity.json/319685/availabilities?start=2026-11-16&end=2026-12-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:12Z] [32690] [WARN] activity 319685 window 2026-12-17..2027-01-16 failed: GET /activity.json/319685/availabilities?start=2026-12-17&end=2027-01-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:13Z] [32690] [WARN] activity 319685 window 2027-01-17..2027-02-16 failed: GET /activity.json/319685/availabilities?start=2027-01-17&end=2027-02-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:14Z] [32690] [WARN] activity 319685 window 2027-02-17..2027-03-19 failed: GET /activity.json/319685/availabilities?start=2027-02-17&end=2027-03-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:16Z] [32690] [WARN] activity 319685 window 2027-03-20..2027-04-19 failed: GET /activity.json/319685/availabilities?start=2027-03-20&end=2027-04-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:17Z] [32690] [WARN] activity 319685 window 2027-04-20..2027-05-14 failed: GET /activity.json/319685/availabilities?start=2027-04-20&end=2027-05-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:18Z] [32690] [WARN] activity 319692 window 2026-05-14..2026-06-13 failed: GET /activity.json/319692/availabilities?start=2026-05-14&end=2026-06-13&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:20Z] [32690] [WARN] activity 319692 window 2026-06-14..2026-07-14 failed: GET /activity.json/319692/availabilities?start=2026-06-14&end=2026-07-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:21Z] [32690] [WARN] activity 319692 window 2026-07-15..2026-08-14 failed: GET /activity.json/319692/availabilities?start=2026-07-15&end=2026-08-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:22Z] [32690] [WARN] activity 319692 window 2026-08-15..2026-09-14 failed: GET /activity.json/319692/availabilities?start=2026-08-15&end=2026-09-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:24Z] [32690] [WARN] activity 319692 window 2026-09-15..2026-10-15 failed: GET /activity.json/319692/availabilities?start=2026-09-15&end=2026-10-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:27Z] [32690] [WARN] activity 319692 window 2026-10-16..2026-11-15 failed: GET /activity.json/319692/availabilities?start=2026-10-16&end=2026-11-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:28Z] [32690] [WARN] activity 319692 window 2026-11-16..2026-12-16 failed: GET /activity.json/319692/availabilities?start=2026-11-16&end=2026-12-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:31Z] [32690] [WARN] activity 319692 window 2026-12-17..2027-01-16 failed: GET /activity.json/319692/availabilities?start=2026-12-17&end=2027-01-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:32Z] [32690] [WARN] activity 319692 window 2027-01-17..2027-02-16 failed: GET /activity.json/319692/availabilities?start=2027-01-17&end=2027-02-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:34Z] [32690] [WARN] activity 319692 window 2027-02-17..2027-03-19 failed: GET /activity.json/319692/availabilities?start=2027-02-17&end=2027-03-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:35Z] [32690] [WARN] activity 319692 window 2027-03-20..2027-04-19 failed: GET /activity.json/319692/availabilities?start=2027-03-20&end=2027-04-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:37Z] [32690] [WARN] activity 319692 window 2027-04-20..2027-05-14 failed: GET /activity.json/319692/availabilities?start=2027-04-20&end=2027-05-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:39Z] [32690] [WARN] activity 319701 window 2026-05-14..2026-06-13 failed: GET /activity.json/319701/availabilities?start=2026-05-14&end=2026-06-13&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:40Z] [32690] [WARN] activity 319701 window 2026-06-14..2026-07-14 failed: GET /activity.json/319701/availabilities?start=2026-06-14&end=2026-07-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:42Z] [32690] [WARN] activity 319701 window 2026-07-15..2026-08-14 failed: GET /activity.json/319701/availabilities?start=2026-07-15&end=2026-08-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:44Z] [32690] [WARN] activity 319701 window 2026-08-15..2026-09-14 failed: GET /activity.json/319701/availabilities?start=2026-08-15&end=2026-09-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:45Z] [32690] [WARN] activity 319701 window 2026-09-15..2026-10-15 failed: GET /activity.json/319701/availabilities?start=2026-09-15&end=2026-10-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:46Z] [32690] [WARN] activity 319701 window 2026-10-16..2026-11-15 failed: GET /activity.json/319701/availabilities?start=2026-10-16&end=2026-11-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:49Z] [32690] [WARN] activity 319701 window 2026-11-16..2026-12-16 failed: GET /activity.json/319701/availabilities?start=2026-11-16&end=2026-12-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:51Z] [32690] [WARN] activity 319701 window 2026-12-17..2027-01-16 failed: GET /activity.json/319701/availabilities?start=2026-12-17&end=2027-01-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:52Z] [32690] [WARN] activity 319701 window 2027-01-17..2027-02-16 failed: GET /activity.json/319701/availabilities?start=2027-01-17&end=2027-02-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:53Z] [32690] [WARN] activity 319701 window 2027-02-17..2027-03-19 failed: GET /activity.json/319701/availabilities?start=2027-02-17&end=2027-03-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:55Z] [32690] [WARN] activity 319701 window 2027-03-20..2027-04-19 failed: GET /activity.json/319701/availabilities?start=2027-03-20&end=2027-04-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:57Z] [32690] [WARN] activity 319701 window 2027-04-20..2027-05-14 failed: GET /activity.json/319701/availabilities?start=2027-04-20&end=2027-05-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:56:59Z] [32690] [WARN] activity 319704 window 2026-05-14..2026-06-13 failed: GET /activity.json/319704/availabilities?start=2026-05-14&end=2026-06-13&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:00Z] [32690] [WARN] activity 319704 window 2026-06-14..2026-07-14 failed: GET /activity.json/319704/availabilities?start=2026-06-14&end=2026-07-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:02Z] [32690] [WARN] activity 319704 window 2026-07-15..2026-08-14 failed: GET /activity.json/319704/availabilities?start=2026-07-15&end=2026-08-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:02Z] [32690] [WARN] activity 319704 window 2026-08-15..2026-09-14 failed: GET /activity.json/319704/availabilities?start=2026-08-15&end=2026-09-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:04Z] [32690] [WARN] activity 319704 window 2026-09-15..2026-10-15 failed: GET /activity.json/319704/availabilities?start=2026-09-15&end=2026-10-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:06Z] [32690] [WARN] activity 319704 window 2026-10-16..2026-11-15 failed: GET /activity.json/319704/availabilities?start=2026-10-16&end=2026-11-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:07Z] [32690] [WARN] activity 319704 window 2026-11-16..2026-12-16 failed: GET /activity.json/319704/availabilities?start=2026-11-16&end=2026-12-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:08Z] [32690] [WARN] activity 319704 window 2026-12-17..2027-01-16 failed: GET /activity.json/319704/availabilities?start=2026-12-17&end=2027-01-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:09Z] [32690] [WARN] activity 319704 window 2027-01-17..2027-02-16 failed: GET /activity.json/319704/availabilities?start=2027-01-17&end=2027-02-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:11Z] [32690] [WARN] activity 319704 window 2027-02-17..2027-03-19 failed: GET /activity.json/319704/availabilities?start=2027-02-17&end=2027-03-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:12Z] [32690] [WARN] activity 319704 window 2027-03-20..2027-04-19 failed: GET /activity.json/319704/availabilities?start=2027-03-20&end=2027-04-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:14Z] [32690] [WARN] activity 319704 window 2027-04-20..2027-05-14 failed: GET /activity.json/319704/availabilities?start=2027-04-20&end=2027-05-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:15Z] [32690] [WARN] activity 319714 window 2026-05-14..2026-06-13 failed: GET /activity.json/319714/availabilities?start=2026-05-14&end=2026-06-13&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:17Z] [32690] [WARN] activity 319714 window 2026-06-14..2026-07-14 failed: GET /activity.json/319714/availabilities?start=2026-06-14&end=2026-07-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:17Z] [32690] [WARN] activity 319714 window 2026-07-15..2026-08-14 failed: GET /activity.json/319714/availabilities?start=2026-07-15&end=2026-08-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:18Z] [32690] [WARN] activity 319714 window 2026-08-15..2026-09-14 failed: GET /activity.json/319714/availabilities?start=2026-08-15&end=2026-09-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:19Z] [32690] [WARN] activity 319714 window 2026-09-15..2026-10-15 failed: GET /activity.json/319714/availabilities?start=2026-09-15&end=2026-10-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:20Z] [32690] [WARN] activity 319714 window 2026-10-16..2026-11-15 failed: GET /activity.json/319714/availabilities?start=2026-10-16&end=2026-11-15&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:21Z] [32690] [WARN] activity 319714 window 2026-11-16..2026-12-16 failed: GET /activity.json/319714/availabilities?start=2026-11-16&end=2026-12-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:22Z] [32690] [WARN] activity 319714 window 2026-12-17..2027-01-16 failed: GET /activity.json/319714/availabilities?start=2026-12-17&end=2027-01-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:23Z] [32690] [WARN] activity 319714 window 2027-01-17..2027-02-16 failed: GET /activity.json/319714/availabilities?start=2027-01-17&end=2027-02-16&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:24Z] [32690] [WARN] activity 319714 window 2027-02-17..2027-03-19 failed: GET /activity.json/319714/availabilities?start=2027-02-17&end=2027-03-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:25Z] [32690] [WARN] activity 319714 window 2027-03-20..2027-04-19 failed: GET /activity.json/319714/availabilities?start=2027-03-20&end=2027-04-19&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:57:28Z] [32690] [WARN] activity 319714 window 2027-04-20..2027-05-14 failed: GET /activity.json/319714/availabilities?start=2027-04-20&end=2027-05-14&lang=EN&currency=USD&includeSoldOut=true -> 404 :: {"message":"No such activity","fields":[]}
+[2026-05-14T06:58:16Z] [32690] [INFO] progress 50/51 activities; 20423 rows so far
+[2026-05-14T06:58:35Z] [32690] [INFO] progress 51/51 activities; 20607 rows so far
+[2026-05-14T06:58:35Z] [32690] [INFO] FULL sync done in 1531.3s — 20607 rows, 51 activities, 108 skipped
+[2026-05-14T06:58:53Z] [43549] [INFO] RESYNC starting (from=2026-05-14T06:58:35.000 to=2026-05-14T06:58:53.000)
+[2026-05-14T06:58:54Z] [43549] [INFO] modified activities: 0
+[2026-05-14T06:58:54Z] [43549] [INFO] RESYNC no-op in 0.73s
+[2026-05-14T06:59:11Z] [43696] [INFO] RESYNC starting (from=2026-05-07T06:59:11.000 to=2026-05-14T06:59:11.000)
+[2026-05-14T06:59:12Z] [43696] [INFO] modified activities: 0
+[2026-05-14T06:59:12Z] [43696] [INFO] RESYNC no-op in 0.76s
+[2026-05-14T06:59:37Z] [43872] [INFO] RESYNC starting (from=2026-04-14T06:59:37.000 to=2026-05-14T06:59:37.000)
+[2026-05-14T06:59:38Z] [43872] [INFO] modified activities: 29 [1199516,386262,120538,386370,1158410,1158320,880737,120540,386267,120539,386265,120534,386263,120533,120535,120536,120537,120542,386264,120541,...]
+[2026-05-14T07:09:26Z] [43872] [INFO] RESYNC done in 589.6s — 29 activities, 16050 rows added (was 20607 rows, now 20607), 0 skipped
+[2026-05-14T07:09:54Z] [48282] [INFO] RESYNC starting (from=2026-04-14T07:09:54.000 to=2026-05-14T07:09:54.000)
+[2026-05-14T07:09:56Z] [48282] [INFO] modified activities: 29 [1199516,386262,120538,386370,1158410,1158320,880737,120540,386267,120539,386265,120534,386263,120533,120535,120536,120537,120542,386264,120541,...]
+[2026-05-14T07:18:37Z] [48282] [INFO] RESYNC done in 522.6s — 29 activities, 16050 rows added (was 20607 rows, now 20607), 0 skipped
+[2026-05-14T07:18:47Z] [52319] [INFO] RESYNC starting (from=2026-05-14T07:18:37.000 to=2026-05-14T07:18:47.000)
+[2026-05-14T07:18:47Z] [52319] [INFO] modified activities: 0
+[2026-05-14T07:18:47Z] [52319] [INFO] RESYNC no-op in 0.71s
+[2026-05-14T07:47:47Z] [64745] [INFO] FULL tour sync starting (host=api.bokun.io, lang=EN, currency=USD)
+[2026-05-14T07:47:48Z] [64745] [INFO] active activities: 51 across 10 suppliers
+[2026-05-14T07:47:56Z] [64745] [WARN] activity 120533 detail failed: GET /activity.json/120533?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:48:06Z] [64745] [INFO] progress 10/51 activities; 9 rows written
+[2026-05-14T07:48:33Z] [64745] [INFO] progress 20/51 activities; 19 rows written
+[2026-05-14T07:48:56Z] [64745] [INFO] progress 30/51 activities; 29 rows written
+[2026-05-14T07:48:57Z] [64745] [WARN] activity 97553 detail failed: GET /activity.json/97553?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:49:13Z] [64745] [WARN] activity 319673 detail failed: GET /activity.json/319673?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:49:15Z] [64745] [WARN] activity 319676 detail failed: GET /activity.json/319676?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:49:17Z] [64745] [WARN] activity 319682 detail failed: GET /activity.json/319682?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:49:19Z] [64745] [WARN] activity 319684 detail failed: GET /activity.json/319684?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:49:21Z] [64745] [WARN] activity 319685 detail failed: GET /activity.json/319685?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:49:24Z] [64745] [WARN] activity 319692 detail failed: GET /activity.json/319692?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:49:25Z] [64745] [WARN] activity 319701 detail failed: GET /activity.json/319701?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:49:26Z] [64745] [WARN] activity 319704 detail failed: GET /activity.json/319704?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:49:28Z] [64745] [WARN] activity 319714 detail failed: GET /activity.json/319714?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:49:33Z] [64745] [INFO] progress 50/51 activities; 39 rows written
+[2026-05-14T07:49:35Z] [64745] [INFO] progress 51/51 activities; 40 rows written
+[2026-05-14T07:49:35Z] [64745] [INFO] FULL tour sync done in 108s — 40 rows, 51 activities (11 skipped)
+[2026-05-14T07:51:41Z] [66458] [INFO] FULL tour sync starting (host=api.bokun.io, lang=EN, currency=USD)
+[2026-05-14T07:51:45Z] [66458] [INFO] active activities: 51 across 10 suppliers
+[2026-05-14T07:51:51Z] [66458] [WARN] activity 120533 detail failed: GET /activity.json/120533?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:52:03Z] [66458] [INFO] progress 10/51 activities; 9 rows written
+[2026-05-14T07:52:28Z] [66458] [INFO] progress 20/51 activities; 19 rows written
+[2026-05-14T07:52:49Z] [66458] [INFO] progress 30/51 activities; 29 rows written
+[2026-05-14T07:52:50Z] [66458] [WARN] activity 97553 detail failed: GET /activity.json/97553?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:53:03Z] [66458] [WARN] activity 319673 detail failed: GET /activity.json/319673?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:53:06Z] [66458] [WARN] activity 319676 detail failed: GET /activity.json/319676?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:53:07Z] [66458] [WARN] activity 319682 detail failed: GET /activity.json/319682?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:53:08Z] [66458] [WARN] activity 319684 detail failed: GET /activity.json/319684?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:53:09Z] [66458] [WARN] activity 319685 detail failed: GET /activity.json/319685?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:53:10Z] [66458] [WARN] activity 319692 detail failed: GET /activity.json/319692?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:53:11Z] [66458] [WARN] activity 319701 detail failed: GET /activity.json/319701?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:53:13Z] [66458] [WARN] activity 319704 detail failed: GET /activity.json/319704?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:53:14Z] [66458] [WARN] activity 319714 detail failed: GET /activity.json/319714?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:53:18Z] [66458] [INFO] progress 50/51 activities; 39 rows written
+[2026-05-14T07:53:19Z] [66458] [INFO] progress 51/51 activities; 40 rows written
+[2026-05-14T07:53:19Z] [66458] [INFO] FULL tour sync done in 97.9s — 40 rows, 51 activities (11 skipped)
+[2026-05-14T07:53:54Z] [67397] [INFO] RESYNC starting (from=2026-05-14T07:53:19.000 to=2026-05-14T07:53:54.000)
+[2026-05-14T07:53:57Z] [67397] [INFO] modified=0 deactivated=0
+[2026-05-14T07:53:57Z] [67397] [INFO] RESYNC done in 2.8s — refreshed 0, deactivated 0, skipped 0, rows 40->40
+[2026-05-14T07:53:57Z] [67412] [INFO] RESYNC starting (from=2026-04-14T07:53:57.000 to=2026-05-14T07:53:57.000)
+[2026-05-14T07:54:00Z] [67412] [INFO] modified=29 deactivated=0 [1199516,386262,120538,386370,1158410,1158320,880737,120540,386267,120539,386265,120534,386263,120533,120535,120536,120537,120542,386264,120541,...]
+[2026-05-14T07:54:26Z] [67412] [WARN] activity 120533 detail failed: GET /activity.json/120533?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:54:50Z] [67412] [INFO] RESYNC done in 52.7s — refreshed 28, deactivated 0, skipped 1, rows 40->40
+[2026-05-14T07:58:00Z] [69167] [INFO] FULL tour sync starting (host=api.bokun.io, lang=EN, currency=USD)
+[2026-05-14T07:58:02Z] [69167] [INFO] active activities: 51 across 10 suppliers
+[2026-05-14T07:58:08Z] [69167] [WARN] activity 120533 detail failed: GET /activity.json/120533?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:58:29Z] [69167] [INFO] progress 10/51 activities; 9 rows written
+[2026-05-14T07:58:49Z] [69167] [INFO] progress 20/51 activities; 19 rows written
+[2026-05-14T07:59:06Z] [69167] [INFO] progress 30/51 activities; 29 rows written
+[2026-05-14T07:59:08Z] [69167] [WARN] activity 97553 detail failed: GET /activity.json/97553?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:59:24Z] [69167] [WARN] activity 319673 detail failed: GET /activity.json/319673?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:59:26Z] [69167] [WARN] activity 319676 detail failed: GET /activity.json/319676?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:59:27Z] [69167] [WARN] activity 319682 detail failed: GET /activity.json/319682?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:59:28Z] [69167] [WARN] activity 319684 detail failed: GET /activity.json/319684?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:59:30Z] [69167] [WARN] activity 319685 detail failed: GET /activity.json/319685?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:59:31Z] [69167] [WARN] activity 319692 detail failed: GET /activity.json/319692?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:59:32Z] [69167] [WARN] activity 319701 detail failed: GET /activity.json/319701?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:59:33Z] [69167] [WARN] activity 319704 detail failed: GET /activity.json/319704?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:59:34Z] [69167] [WARN] activity 319714 detail failed: GET /activity.json/319714?lang=EN&currency=USD -> 404 :: {"message":"Activity not found","fields":[]}
+[2026-05-14T07:59:39Z] [69167] [INFO] progress 50/51 activities; 39 rows written
+[2026-05-14T07:59:40Z] [69167] [INFO] progress 51/51 activities; 40 rows written
+[2026-05-14T07:59:40Z] [69167] [INFO] FULL tour sync done in 99.9s — 40 rows, 51 activities (11 skipped)
+[2026-05-14T08:01:07Z] [70558] [INFO] RESYNC starting (from=2026-05-14T07:59:40.000 to=2026-05-14T08:01:07.000)
+[2026-05-14T08:01:08Z] [70558] [INFO] modified=0 deactivated=0
+[2026-05-14T08:01:08Z] [70558] [INFO] RESYNC done in 1.6s — refreshed 0, deactivated 0, skipped 0, rows 40->40
+[2026-05-14T08:50:25Z] [93969] [INFO] BOOKABILITY probe starting
+[2026-05-14T08:50:28Z] [93969] [INFO] probing 51 activities
